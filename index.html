@@ -34,7 +34,13 @@
   var now = new Date(), preview = /[?&]sale=1/.test(location.search);
   var on = now >= new Date(2026, 10, 23) && now < new Date(2026, 11, 1);
   if (!on && !preview) return;
-  document.getElementById("sale").hidden = false;
+  var sale = document.getElementById("sale");
+  sale.hidden = false;
+  /* Monday, November 30: the last day is the Cyber Monday Deal. */
+  if (now >= new Date(2026, 10, 30) || /[?&]cyber=1/.test(location.search)) {
+    sale.querySelector(".sale-title").textContent = "⚡ Cyber Monday Deal";
+    sale.querySelector(".sale-detail").innerHTML = "30% off your first year · code <strong>THANKS30</strong> · ends tonight";
+  }
   document.addEventListener("DOMContentLoaded", function () {
     var yearly = document.querySelector('[data-checkout="yearly"]');
     if (yearly) { yearly.href += "?prefilled_promo_code=THANKS30"; yearly.textContent = "Subscribe yearly, 30% off"; }
