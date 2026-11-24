@@ -244,3 +244,18 @@ picture img.zoomable { cursor: zoom-in; }
 .zoom-hint { position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%); color: #fff; background: rgba(0, 0, 0, .55); padding: 6px 14px; border-radius: 999px; font-size: 13px; pointer-events: none; }
 
 [hidden] { display: none !important; }
+
+/* Thanksgiving Week Sale (Nov 23 to 30, 2026): the app's orange banner. */
+.sale {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 18px;
+  padding: 11px 16px; text-decoration: none; color: #fff; text-align: center;
+  background: linear-gradient(90deg, #b5481a, #e39a2b);
+}
+.sale[hidden] { display: none; }
+.sale-title { font-weight: 800; font-size: 16px; letter-spacing: -0.01em; }
+.sale-detail { font-size: 15px; font-weight: 500; opacity: 0.97; }
+.sale-button {
+  background: #fff; color: #9a3d14; font-weight: 800; font-size: 14px;
+  padding: 6px 14px; border-radius: 999px; white-space: nowrap;
+}
+.sale:hover .sale-button { background: #fff4e6; }
