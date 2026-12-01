@@ -23,31 +23,6 @@
 </head>
 <body>
 
-<!-- Thanksgiving Week Sale: shows by itself Nov 23 to Nov 30, 2026, like the app's. -->
-<a id="sale" class="sale" hidden href="https://buy.stripe.com/6oU00c9PU13ZabYgUpbV604?prefilled_promo_code=THANKS30">
-  <span class="sale-title">🍂 Thanksgiving Week Sale</span>
-  <span class="sale-detail">30% off your first year · code <strong>THANKS30</strong> · ends Nov 30</span>
-  <span class="sale-button">Get the Deal</span>
-</a>
-<script>
-(function () {
-  var now = new Date(), preview = /[?&]sale=1/.test(location.search);
-  var on = now >= new Date(2026, 10, 23) && now < new Date(2026, 11, 1);
-  if (!on && !preview) return;
-  var sale = document.getElementById("sale");
-  sale.hidden = false;
-  /* Monday, November 30: the last day is the Cyber Monday Deal. */
-  if (now >= new Date(2026, 10, 30) || /[?&]cyber=1/.test(location.search)) {
-    sale.querySelector(".sale-title").textContent = "⚡ Cyber Monday Deal";
-    sale.querySelector(".sale-detail").innerHTML = "30% off your first year · code <strong>THANKS30</strong> · ends tonight";
-  }
-  document.addEventListener("DOMContentLoaded", function () {
-    var yearly = document.querySelector('[data-checkout="yearly"]');
-    if (yearly) { yearly.href += "?prefilled_promo_code=THANKS30"; yearly.textContent = "Subscribe yearly, 30% off"; }
-  });
-})();
-</script>
-
 <header class="site">
   <div class="wrap">
     <a class="brand" href="#"><img src="images/icon.png" alt="Metadata Express">Metadata Express</a>
