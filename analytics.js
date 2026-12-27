@@ -1,6 +1,9 @@
 // Anonymous visit and click counts for Metadata Express.
 // No cookies; nothing that identifies you is stored.
 (function () {
+  // Only the real site counts: a copy opened on this computer, a preview
+  // or a test never sends anything.
+  if (!/(^|\.)metadataexpress\.com$/.test(location.hostname)) return;
   var URL_ = "https://metadata-express-license.metadata-express-license.workers.dev/hit";
 
   function send(data) {

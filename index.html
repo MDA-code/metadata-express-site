@@ -17,259 +17,430 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://metadataexpress.com/images/og.png">
-  <link rel="stylesheet" href="style.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Metadata Express", "url": "https://metadataexpress.com/", "image": "https://metadataexpress.com/images/og.png", "applicationCategory": "MultimediaApplication", "operatingSystem": "macOS, Windows", "description": "Desktop app for creatives (sports photographers, videographers and social teams): import photos from SD cards, cull RAW files, tag athletes by jersey number from a roster, write Getty-style captions and full IPTC metadata, label video clips as you watch them, and send photos and clips to editors through Dropbox, Google Drive, Box, OneDrive or FTP.", "featureList": ["Import from SD cards and drives with backup, renaming and IPTC templates", "Fast RAW culling for Sony, Canon, Nikon and Fujifilm", "Tag athletes by jersey number from a roster", "Getty-style captions", "Full IPTC templates (byline, credit, copyright, location, job ID)", "Send to Dropbox, Google Drive, Box, OneDrive, FTP and SFTP", "Rosters from ESPN, NFL, NBA, NHL, MLB, MLS and college sites", "Rename files with player names", "Label video clips by jersey number and your own play codes (Label Clips)", "Plays MXF, MOV and MP4: XAVC, ProRes, DNxHD, HEVC, AVCHD", "Export video selects to Premiere Pro, Final Cut Pro and DaVinci Resolve", "Changeable keyboard shortcuts"], "offers": [{"@type": "Offer", "name": "Monthly", "price": "9.99", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Yearly", "price": "99.00", "priceCurrency": "USD"}], "publisher": {"@type": "Organization", "name": "Metadata Express", "url": "https://metadataexpress.com/", "logo": "https://metadataexpress.com/images/icon.png", "email": "support@metadataexpress.com"}, "softwareVersion": "5.7.1", "downloadUrl": "https://metadataexpress.com/#download", "screenshot": ["https://metadataexpress.com/images/tagging.png", "https://metadataexpress.com/images/cull.png", "https://metadataexpress.com/images/label-clips.png"], "applicationSubCategory": "Photo and video metadata"}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it use AI?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you want it to. Tagging, captions, culling and Lightroom transfer use no AI: you type a number and it looks the name up in your own roster. AI Suggest is optional, off by default, and runs only on your computer. If your clients require no AI at all, download the Non AI version: it doesn't include any AI software, and it updates only to Non AI versions."}}, {"@type": "Question", "name": "Do my photos or clips get uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Metadata Express works on the photos and video clips on your computer and writes the metadata into the files themselves. Your files, rosters and captions never leave your computer unless you send them."}}, {"@type": "Question", "name": "How do I make a roster?", "acceptedAnswer": {"@type": "Answer", "text": "It's a list with one line per athlete: their jersey number and name. Let Metadata Express make one from the team's roster page, or type it in the app with Choose Roster › Create a Roster. It's kept in your Saved Rosters, and New Season copies it for next year. You can also bring in a text file; see our step-by-step roster guide."}}, {"@type": "Question", "name": "Can it send photos to my editors or social team?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Click Send in Import / Cull and add a destination: your Dropbox, Google Drive, Box or OneDrive folder (found automatically; their app uploads it), or an FTP / SFTP server from your outlet or team. Photos go in the background, JPEGs only if you like, and can go automatically right after you import a card. Passwords are kept in your computer's keychain."}}, {"@type": "Question", "name": "Will it run on my computer?", "acceptedAnswer": {"@type": "Answer", "text": "Mac: it needs Apple silicon (M1, M2, M3, M4 or newer) and macOS 13 Ventura or later. To check, open the Apple menu → About This Mac: “Chip” should say Apple M… and the macOS version should be 13 or higher. Intel Macs aren't supported. Windows: 64-bit Windows 10 or 11. AI Suggest also needs 16 GB of memory (on a Mac, macOS 14 Sonoma or later; on Windows, an NVIDIA graphics card with 8 GB of video memory); everything else runs on any supported computer. Try it free for 14 days to be sure."}}, {"@type": "Question", "name": "Which files does it work with?", "acceptedAnswer": {"@type": "Answer", "text": "JPEG and RAW files from every major camera: Sony, Canon, Nikon, Fujifilm, OM System / Olympus, Panasonic, Pentax, Ricoh, Leica, Hasselblad, Phase One, Sigma and DNG. Tags and captions go inside JPEGs and into an .xmp file next to each RAW, which Lightroom and other photo software read."}}, {"@type": "Question", "name": "Does it work with video?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with Label Clips. It plays your clips (MXF, MOV and MP4 from Sony, Canon, Panasonic, Fujifilm, Nikon, phones and GoPro, including XAVC, ProRes, DNxHD and HEVC) and lets you rename each one as you watch: a jersey number and Enter puts in the player, your own codes add the play. Mark In / Out and export your selects as a timeline for Premiere Pro, Final Cut Pro or DaVinci Resolve. Camera RAW video (BRAW, R3D) can be renamed and sent, but needs the camera maker's software to play."}}, {"@type": "Question", "name": "Will it work with the platform my team uses?", "acceptedAnswer": {"@type": "Answer", "text": "Metadata Express writes standard IPTC and XMP keywords and captions, the same fields Lightroom, wire services and most photo-sharing and athlete-delivery platforms read."}}, {"@type": "Question", "name": "Can it rename my files with player names?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In Session Setup, check Rename photos with player names when saving and choose a style: HaleMarcus1, Hale_Marcus_1, HALE_1, MarcusHale1 or Marcus_Hale_1. Photos with several players get every name (MarcusHale_DevinBrooks1), numbers continue from what's already in the folder so nothing is overwritten, and the tags and captions are still written as usual."}}, {"@type": "Question", "name": "Will it overwrite the IPTC template I already use?", "acceptedAnswer": {"@type": "Answer", "text": "No. Metadata Express only writes the caption, keywords, the people shown and the template fields you fill in. Everything else already in your photos (byline, location, instructions, ratings, camera data) is kept. You can also build your full template right in the app."}}, {"@type": "Question", "name": "Does it work without internet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It needs a connection once every 7 days to confirm your subscription, and once to download AI Suggest if you turn it on."}}, {"@type": "Question", "name": "Can I use it on my laptop and my desktop?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Each subscription works on 2 computers. You can move it to a new computer anytime from About & License > Deactivate."}}, {"@type": "Question", "name": "How do I cancel or change my plan?", "acceptedAnswer": {"@type": "Answer", "text": "Open Manage subscription (or About & License › Manage Subscription in the app) and sign in with the email you subscribed with. You can switch between monthly and yearly, update your card, or cancel. If you cancel, you keep using Metadata Express until the end of the period you paid for and won't be charged again. See our refund policy."}}, {"@type": "Question", "name": "Is there a Windows version?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Download for Windows above. Your subscription's 2 computers can be any mix of Mac and Windows."}}, {"@type": "Question", "name": "Can I suggest a feature?", "acceptedAnswer": {"@type": "Answer", "text": "Please do. Click Got an idea? (or Suggest a feature) in the app, send a suggestion on the website, or email suggestions@metadataexpress.com. Every one is read by the person who builds Metadata Express."}}, {"@type": "Question", "name": "How do I get help?", "acceptedAnswer": {"@type": "Answer", "text": "Send us a message through the contact form and we'll reply by email."}}]}</script>
+  <link rel="stylesheet" href="home.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Metadata Express", "url": "https://metadataexpress.com/", "image": "https://metadataexpress.com/images/og.png", "applicationCategory": "MultimediaApplication", "operatingSystem": "macOS, Windows", "description": "Desktop app for creatives (sports photographers, videographers and social teams): import photos from SD cards, cull RAW files, tag athletes by jersey number from a roster, write Getty-style captions and full IPTC metadata, label video clips as you watch them, and send photos and clips to editors through Dropbox, Google Drive, Box, OneDrive or FTP.", "featureList": ["Import from SD cards and drives with backup, renaming and IPTC templates", "Fast RAW culling for Sony, Canon, Nikon and Fujifilm", "Tag athletes by jersey number from a roster", "Getty-style captions", "Full IPTC templates (byline, credit, copyright, location, job ID)", "Send to Dropbox, Google Drive, Box, OneDrive, FTP and SFTP", "Rosters from ESPN, NFL, NBA, NHL, MLB, MLS and college sites", "Rename files with player names", "Label video clips by jersey number and your own play codes (Label Clips)", "Game Book (beta): suggest each clip's play from a college football or basketball play-by-play PDF", "Templates that share rosters, codes, naming and captions with a whole team", "Plays MXF, MOV and MP4: XAVC, ProRes, DNxHD, HEVC, AVCHD", "Export video selects to Premiere Pro, Final Cut Pro and DaVinci Resolve", "Changeable keyboard shortcuts"], "offers": [{"@type": "Offer", "name": "Monthly", "price": "9.99", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Yearly", "price": "99.00", "priceCurrency": "USD"}], "publisher": {"@type": "Organization", "name": "Metadata Express", "url": "https://metadataexpress.com/", "logo": "https://metadataexpress.com/images/icon.png", "email": "support@metadataexpress.com"}, "softwareVersion": "6.2.10", "downloadUrl": "https://metadataexpress.com/#download", "screenshot": ["https://metadataexpress.com/images/home/tagging-2000.webp", "https://metadataexpress.com/images/home/label-clips-2000.webp", "https://metadataexpress.com/images/home/cull-2000.webp"], "applicationSubCategory": "Photo and video metadata"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it use AI?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you want it to. Tagging, captions, culling and Lightroom transfer use no AI: you type a number and it looks the name up in your own roster. AI Suggest is optional, off by default, and runs only on your computer. If your clients require no AI at all, download the Non AI version: it doesn't include any AI software, and it updates only to Non AI versions."}}, {"@type": "Question", "name": "Do my photos or clips get uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Metadata Express works on the photos and video clips on your computer and writes the metadata into the files themselves. Your files, rosters and captions never leave your computer unless you send them."}}, {"@type": "Question", "name": "How do I make a roster?", "acceptedAnswer": {"@type": "Answer", "text": "It's a list with one line per athlete: their jersey number and name. Let Metadata Express make one from the team's roster page, or type it in the app with Choose Roster › Create a Roster. It's kept in your Saved Rosters, and New Season copies it for next year. You can also bring in a text file; see our step-by-step roster guide."}}, {"@type": "Question", "name": "Can it send photos to my editors or social team?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Click Send in Import / Cull and add a destination: your Dropbox, Google Drive, Box or OneDrive folder (found automatically; their app uploads it), or an FTP / SFTP server from your outlet or team. Photos go in the background, JPEGs only if you like, and can go automatically right after you import a card. Passwords are kept in your computer's keychain."}}, {"@type": "Question", "name": "Will it run on my computer?", "acceptedAnswer": {"@type": "Answer", "text": "Mac: it needs Apple silicon (M1, M2, M3, M4 or newer) and macOS 13 Ventura or later. To check, open the Apple menu → About This Mac: “Chip” should say Apple M… and the macOS version should be 13 or higher. Intel Macs aren't supported. Windows: 64-bit Windows 10 or 11. AI Suggest also needs 16 GB of memory (on a Mac, macOS 14 Sonoma or later; on Windows, an NVIDIA graphics card with 8 GB of video memory); everything else runs on any supported computer. Try it free for 14 days to be sure."}}, {"@type": "Question", "name": "Which files does it work with?", "acceptedAnswer": {"@type": "Answer", "text": "JPEG and RAW files from Sony, Canon, Nikon, Fujifilm, OM System / Olympus, Panasonic, Pentax, Ricoh, Leica, Hasselblad, Phase One, Sigma and DNG. Tags and captions go inside JPEGs and into an .xmp file next to each RAW, which Lightroom and other photo software read."}}, {"@type": "Question", "name": "Does it work with video?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with Label Clips. It plays your clips (MXF, MOV and MP4 from Sony, Canon, Panasonic, Fujifilm, Nikon, phones and GoPro, including XAVC, ProRes, DNxHD and HEVC) and lets you rename each one as you watch: a jersey number and Enter puts in the player, your own codes add the play. Mark In / Out and export your selects as a timeline for Premiere Pro, Final Cut Pro or DaVinci Resolve. Camera RAW video (BRAW, R3D) can be renamed and sent, but needs the camera maker's software to play."}}, {"@type": "Question", "name": "What is Game Book?", "acceptedAnswer": {"@type": "Answer", "text": "Game Book (beta) in Label Clips reads the game's play-by-play PDF and lines your clips up with the plays by when each clip was recorded. It suggests the likeliest three plays for each clip, named your way. It reads college football and basketball books from NCAA LiveStats and school stat crews; more layouts are coming. See how Game Book works."}}, {"@type": "Question", "name": "Will it work with the platform my team uses?", "acceptedAnswer": {"@type": "Answer", "text": "Metadata Express writes standard IPTC and XMP keywords and captions, the same fields Lightroom, wire services and most photo-sharing and athlete-delivery platforms read."}}, {"@type": "Question", "name": "Can it rename my files with player names?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In Session Setup, check Rename photos with player names when saving and choose a style: HaleMarcus1, Hale_Marcus_1, HALE_1, MarcusHale1 or Marcus_Hale_1. Photos with several players get every name (MarcusHale_DevinBrooks1), numbers continue from what's already in the folder so nothing is overwritten, and the tags and captions are still written as usual."}}, {"@type": "Question", "name": "Will it overwrite the IPTC template I already use?", "acceptedAnswer": {"@type": "Answer", "text": "No. Metadata Express only writes the caption, keywords, the people shown and the template fields you fill in. Everything else already in your photos (byline, location, instructions, ratings, camera data) is kept. You can also build your full template right in the app."}}, {"@type": "Question", "name": "Does it work without internet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It needs a connection once every 7 days to confirm your subscription, and once to download AI Suggest if you turn it on."}}, {"@type": "Question", "name": "Can I use it on my laptop and my desktop?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Each subscription works on 2 computers. You can move it to a new computer anytime from About & License > Deactivate."}}, {"@type": "Question", "name": "How do I cancel or change my plan?", "acceptedAnswer": {"@type": "Answer", "text": "Open Manage subscription (or About & License › Manage Subscription in the app) and sign in with the email you subscribed with. You can switch between monthly and yearly, update your card, or cancel. If you cancel, you keep using Metadata Express until the end of the period you paid for and won't be charged again. See our refund policy."}}, {"@type": "Question", "name": "Is there a Windows version?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Download for Windows above. Your subscription's 2 computers can be any mix of Mac and Windows."}}, {"@type": "Question", "name": "Can I suggest a feature?", "acceptedAnswer": {"@type": "Answer", "text": "Please do. Click Got an idea? (or Suggest a feature) in the app, send a suggestion here, or email suggestions@metadataexpress.com. Every one is read by the person who builds Metadata Express."}}, {"@type": "Question", "name": "How do I get help?", "acceptedAnswer": {"@type": "Answer", "text": "Send us a message through the contact form and we'll reply by email."}}]}</script>
 </head>
 <body>
 
 <header class="site">
   <div class="wrap">
-    <a class="brand" href="#"><img src="images/icon.png" alt="Metadata Express">Metadata Express</a>
-    <nav class="links">
-      <a class="hide-sm" href="#features">Features</a>
-      <a class="hide-sm" href="#video">Video</a>
-      <a class="hide-sm" href="#pricing">Pricing</a>
-      <a class="hide-sm" href="guides.html">Guides</a>
-      <a class="hide-sm" href="contact.html">Contact</a>
-      <a class="btn primary small" href="#download">Free trial</a>
+    <a class="brand" href="#top"><img src="images/icon.png" alt="" width="36" height="36">Metadata Express</a>
+    <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="main-menu"><span class="bars" aria-hidden="true"></span>Menu</button>
+    <nav class="links" id="main-menu" aria-label="Main">
+      <a href="#photo">Photography</a>
+      <a href="#video">Video</a>
+      <a href="#team">Teams</a>
+      <a href="guides.html">Guides</a>
+      <a href="#pricing">Pricing</a>
+      <a href="contact.html?topic=help">Support</a>
+      <a class="btn primary small" href="#download" data-track="nav_trial">Download</a>
     </nav>
   </div>
 </header>
 
-<main>
+<main id="top">
 
 <section class="hero">
   <div class="wrap">
-    <span class="eyebrow">Built for creatives</span>
-    <h1>Photos and clips, <span>tagged and named</span> in seconds.</h1>
-    <p class="lead">Type a jersey number and Metadata Express fills in the athlete's name: keywords and a Getty-style caption in every photo, and a clear name on every video clip as you watch it. Import straight from your SD card, cull fast, then send it all to your editors or Lightroom.</p>
-    <div class="ctas">
-      <a class="btn primary" id="hero-mac" href="https://github.com/MDA-code/metadata-express/releases/latest/download/Metadata-Express.dmg">Download for Mac</a>
-      <a class="btn" id="hero-windows" href="https://github.com/MDA-code/metadata-express/releases/latest/download/Metadata-Express-Setup.exe">Download for Windows</a>
-    </div>
-    <div class="phone-cta" hidden>
-      <p>Metadata Express runs on a Mac or Windows computer. Send yourself the link to download it there:</p>
-      <div class="ctas">
-        <a class="btn primary" id="phone-email" href="mailto:?subject=Metadata%20Express&amp;body=Download%20Metadata%20Express%20on%20your%20Mac%20or%20Windows%20computer%20(free%20for%2014%20days)%3A%0A%0Ahttps%3A%2F%2Fmetadataexpress.com%2F%23download">Email me the link</a>
-        <button class="btn" id="phone-share" type="button" hidden>Share the link</button>
+    <div class="hero-text">
+      <h1>When the game ends,<br><span>your work begins.</span></h1>
+      <p class="lead">Tag athletes, caption photos, organize footage and deliver content faster with one application built for sports creatives.</p>
+      <div class="hero-cta">
+        <div class="ctas" id="hero-ctas">
+          <a class="btn primary" id="hero-mac" data-track="hero_mac" href="https://github.com/MDA-code/metadata-express/releases/latest/download/Metadata-Express.dmg">Download for Mac</a>
+          <a class="btn" id="hero-windows" data-track="hero_windows" href="https://github.com/MDA-code/metadata-express/releases/latest/download/Metadata-Express-Setup.exe">Download for Windows</a>
+        </div>
+        <div class="phone-cta" hidden>
+        <div class="send">
+          <button class="btn primary send-toggle" id="phone-toggle" type="button" aria-expanded="false" aria-controls="phone-actions">Send Download Link</button>
+          <div class="send-actions" id="phone-actions" hidden>
+            <a class="btn" id="phone-email" data-track="phone_email" href="mailto:?subject=Metadata%20Express&amp;body=Download%20Metadata%20Express%20on%20your%20Mac%20or%20Windows%20computer%20(free%20for%2014%20days)%3A%0A%0Ahttps%3A%2F%2Fmetadataexpress.com%2F%23download">Email me the link</a>
+            <button class="btn share-link" id="phone-share" data-track="phone_share" type="button" hidden>Share the link</button>
+            <button class="btn copy-link" id="phone-copy" data-track="phone_copy" type="button">Copy the link</button>
+            <p class="copied" role="status"></p>
+          </div>
+        </div>
+        </div>
+      </div>
+      <div class="hero-facts">
+        <ul class="facts">
+          <li>14 days free</li>
+          <li>No account required</li>
+          <li>No credit card required</li>
+        </ul>
+        <p class="fine">Then <a href="#pricing">$9.99 a month or $99 a year</a>. For Mac and Windows: <a href="#requirements">system requirements</a>.</p>
+      </div>
+      <div class="try">
+        <a class="textlink" href="#photo" data-track="hero_try_photo">Try photo tagging ↓</a>
+        <a class="textlink" href="#book" data-track="hero_try_video">Try video labeling ↓</a>
       </div>
     </div>
-    <p class="note">Free 14-day trial, no card needed · then <a href="#pricing">$9.99 a month or $99 a year</a> · Cancel anytime · Your files never leave your computer · <a href="#download">Non AI versions</a></p>
-    <div class="shot"><picture><source type="image/webp" srcset="images/demo.webp"><img src="images/tagging.png" alt="Metadata Express tagging a game: typing a jersey number adds the athlete's name, and the Getty-style caption fills in automatically" width="1500" height="940"></picture></div>
-  </div>
-</section>
-
-<section class="quotes">
-  <div class="wrap">
-    <h2>From the people using it</h2>
-    <div class="quote-grid">
-      <figure class="card quote"><blockquote>We feel like it was literally tailor-made for us. I can't tell you how many jaws were on the floor when I was showing them the program.</blockquote><figcaption>B1G College Athletics Creative Team</figcaption></figure>
-      <figure class="card quote"><blockquote>It's seriously been a game changer for getting things labeled.</blockquote><figcaption>Big 12 University Creative Department</figcaption></figure>
+    <div class="preview">
+      <div class="stage" id="stage"><img class="screen" id="shot" fetchpriority="high" src="images/home/tagging-1200.webp" srcset="images/home/tagging-800.webp 800w, images/home/tagging-1200.webp 1200w, images/home/tagging-2000.webp 2000w" sizes="(max-width: 860px) 92vw, 56vw" width="2000" height="1251" alt="Tagging a baseball lineup: three players tagged by jersey number, with the caption filled in"></div>
+      <div class="tabs">
+        <div class="tablist" role="group" aria-label="App screens">
+          <button type="button" aria-pressed="true" data-shot="0">Photography</button>
+          <button type="button" aria-pressed="false" data-shot="1">Video</button>
+          <button type="button" aria-pressed="false" data-shot="2">Cull</button>
+        </div>
+        <button class="enlarge" type="button" id="enlarge">Enlarge ↗</button>
+      </div>
+      <p class="caption-line" id="shot-caption" aria-live="polite">Tagging: jersey numbers become names, and the caption is written from the game details.</p>
     </div>
   </div>
 </section>
 
-<section id="features">
+<section class="proof">
   <div class="wrap">
+    <span class="kicker">From the people using it</span>
+    <div class="voices">
+      <figure><blockquote>We feel like it was literally tailor-made for us. I can't tell you how many jaws were on the floor when I was showing them the program.</blockquote><figcaption>B1G College Athletics Creative Team</figcaption></figure>
+      <figure><blockquote>It's seriously been a game changer for getting things labeled.</blockquote><figcaption>Big 12 University Creative Department</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="light" id="photo">
+  <div class="wrap lab">
+    <div>
+      <span class="kicker">Sports photography tagging · Try it</span>
+      <h2>One number.<br>Less post-game work.</h2>
+      <p class="lead">Enter an athlete's jersey number and MDX generates the caption, adds keywords and can rename the photo using your team's preferred format.</p>
+      <div class="scene" id="scene">
+        <img src="images/home/lineup.webp" loading="lazy" width="873" height="491" alt="Riverside Hawks baseball players lined up with their backs to the camera, numbers 7, 30, 44, 19, 3, 1, 10, 11 and 46">
+        <svg id="spot" viewBox="0 0 873 491" aria-hidden="true"></svg>
+        <div id="spot-tags" aria-hidden="true"></div>
+      </div>
+      <p class="fine sample-note">Interactive example using a sample team and roster.</p>
+    </div>
+    <div>
+      <div class="desk">
+        <form id="tag-form">
+          <div class="label-row"><label for="jersey">Jersey number</label><button class="reset" type="button" id="photo-reset">Reset</button></div>
+          <div class="row entry">
+            <input type="text" id="jersey" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="#" aria-describedby="jersey-help">
+            <button class="btn small" type="submit">Tag</button>
+            <span class="chips" id="chips"></span>
+          </div>
+          <p class="fine help" id="jersey-help">Type a number and press Enter, or tap a player. Tag up to three.</p>
+        </form>
+        <div class="tagged" id="tagged" aria-label="Tagged athletes" role="group"></div>
+        <div class="rename" id="photo-rename">
+          <div><span class="label">From the camera</span><span class="file old" id="before"></span></div>
+          <div><span class="label">Renamed</span><span class="file new" id="filename"></span></div>
+        </div>
+        <label for="format">File name format</label>
+        <select id="format"></select>
+        <div class="out"><span class="label">Caption (IPTC description)</span><span class="value" id="caption"></span></div>
+        <div class="out"><span class="label">Keywords</span><span class="value tags" id="keywords"></span></div>
+        <p class="visually-hidden" id="photo-live" role="status"></p>
+      </div>
+      <div class="after-demo">
+        <p>Try it on your own photos.</p>
+        <a class="btn primary os-btn" data-track="photo_demo_trial" href="#download">Download the free trial</a>
+        <a class="textlink" href="roster.html">Make your roster</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="video">
+  <div class="wrap">
+    <div class="video-intro">
+      <div>
+        <span class="kicker">Sports video logging · Label Clips</span>
+        <h2>Name every clip<br>as you watch it.</h2>
+        <p class="lead">Type a jersey number and Enter for the player, add the play with your own short codes, then <kbd>+</kbd> to rename and go to the next clip.</p>
+        <ul>
+          <li>Plays MXF, MOV and MP4 straight off the drive, frame by frame</li>
+          <li>Players who share a last name get their initial (Jones B)</li>
+          <li>Name Format puts the date, your initials, a game code or clip number in every name</li>
+        </ul>
+      </div>
+      <img class="screen" src="images/home/name-format-820.webp" srcset="images/home/name-format-820.webp 820w, images/home/name-format-1640.webp 1640w" sizes="(max-width: 860px) 92vw, 620px" width="1640" height="1334" alt="Name Format window: the date and the label make the clip name, with choices for spaces, underscores and capitals" loading="lazy" data-zoom>
+    </div>
+
+    <div class="dark" id="book">
+      <div class="book-head">
+        <div>
+          <span class="kicker">Football and basketball Game Book · Beta · Try it</span>
+          <h2>Find the play<br>behind every clip.</h2>
+        </div>
+        <div>
+          <p class="lead">Add the game's play-by-play PDF. Metadata Express matches your clips to the plays by when each clip was recorded and suggests the likeliest three. Pick one, then rename the clip.</p>
+          <p class="fine">Reads college football and basketball play-by-play books (NCAA LiveStats and school stat crews). More layouts are coming. <a href="name-football-clips-from-play-by-play.html">How Game Book works</a></p>
+        </div>
+      </div>
+      <div class="bench">
+        <div class="bench-clip">
+          <p class="step"><b>1</b> The clip <span>C0048.MXF · recorded 3:50 PM</span></p>
+          <div class="field" id="field">
+            <svg id="field-svg" viewBox="60 13.6 52 26" role="img" aria-labelledby="field-title"><title id="field-title">Diagram of the play</title></svg>
+            <div class="field-bar"><button class="btn small" type="button" id="field-play">Replay</button><span class="track"><i id="field-track"></i></span><span id="field-result"></span></div>
+          </div>
+          <p class="from-book" id="from-book"></p>
+          <p class="fine">Play diagram drawn from the sample game's play-by-play. In the app, your own footage plays here.</p>
+        </div>
+        <div class="bench-name">
+          <p class="step"><b>2</b> The play <span>Game Book's three suggestions</span></p>
+          <div class="plays" id="plays" role="group" aria-label="Plays suggested for this clip"></div>
+          <p class="step"><b>3</b> The name</p>
+          <div class="rename" id="clip-rename">
+            <div><span class="label">From the camera</span><span class="file old">C0048.MXF</span></div>
+            <div><span class="label">Renamed</span><span class="file new" id="clip-name"></span></div>
+          </div>
+          <p class="visually-hidden" id="clip-live" role="status"></p>
+          <div class="pair">
+            <div>
+              <span class="label" id="style-label">Label Style</span>
+              <div class="switch2" role="group" aria-labelledby="style-label">
+                <button type="button" data-style="team" aria-pressed="true">Your team's words</button>
+                <button type="button" data-style="mdx" aria-pressed="false">MDX's words</button>
+              </div>
+            </div>
+            <div>
+              <label for="clip-format">Name Format</label>
+              <select id="clip-format"></select>
+            </div>
+          </div>
+        </div>
+        <div class="taught">
+          <p class="fine"><strong>Teach it once.</strong> Name one touchdown your way and Label Style words every touchdown catch like it:</p>
+          <div class="tags" id="touchdowns"></div>
+        </div>
+      </div>
+      <div class="after-demo">
+        <p>Try it on your next game.</p>
+        <a class="btn primary os-btn" data-track="video_demo_trial" href="#download">Download the free trial</a>
+        <a class="textlink" href="label-sports-video-clips.html">Labeling clips by player</a>
+      </div>
+    </div>
+
+    <div class="handoff">
+      <h3>Video selects and editing timelines</h3>
+      <p>Star clips or mark In and Out points, then export a timeline for <strong>Premiere Pro</strong>, <strong>Final Cut Pro</strong> or <strong>DaVinci Resolve</strong>, trimmed and already named. <a href="guide-video-selects.html">How it works</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="team" id="team">
+  <div class="wrap">
+    <div class="team-grid">
+      <div>
+        <span class="kicker">For athletic creative departments</span>
+        <h2><span>Your team.</span> <span>Your workflow.</span> <span>Your way.</span></h2>
+        <p class="lead">Choose your custom file naming once. Photographers, videographers and student workers all follow it, on every computer.</p>
+        <ol class="flow">
+          <li><strong>Set it up once.</strong> One person picks the rosters, codes, photo and clip naming, and Label Style.</li>
+          <li><strong>Save a template.</strong> It's one file. Send it by email, AirDrop or a shared drive.</li>
+          <li><strong>Everyone opens it.</strong> Student workers type jersey numbers; the spellings and names are already right.</li>
+        </ol>
+        <p class="fine">One license key covers the team, 2 computers per seat. 3 or more seats are 10% off. <a href="#pricing" data-track="team_pricing">Team pricing</a></p>
+      </div>
+      <div>
+        <p class="label" id="conv-label">Same clip, four ways to name it. Pick one:</p>
+        <div class="convs" id="convs" role="group" aria-labelledby="conv-label"></div>
+        <div class="folder">
+          <p class="folder-head"><strong>Everyone's files, one template</strong><span id="conv-why"></span></p>
+          <ul id="team-files"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="features" id="features">
+  <div class="wrap">
+    <span class="kicker">Everything in one app</span>
     <h2>Everything between the shutter and the upload</h2>
-    <p class="sub">Made by a working sports photographer for game-day speed: keyboard-first, accurate names, captions that read like the wire.</p>
-    <div class="grid">
-      <div class="card"><div class="icon">#</div><h3>Tag by jersey number</h3><p>Type <kbd>8</kbd> and press Enter. Your roster turns numbers, positions and short codes into exact names for both teams, so they match the athletes' accounts every time. Go back and fix any photo; its caption follows.</p></div>
-      <div class="card"><div class="icon">✎</div><h3>Getty-style captions</h3><p>"Player of the Team during the A vs. B game at Stadium on Date. (Photo by You)". Written for you, with caption ideas from the official game book, or your own sentence in one keystroke. <a href="sports-photo-captioning-software.html">More on captions</a>.</p></div>
-      <div class="card"><div class="icon">✦</div><h3>AI Suggest</h3><p>Reads jersey numbers and learns faces while you tag, then offers the names. It runs on your computer, not in the cloud. Optional, and there's a Non AI version.</p></div>
-      <div class="card"><div class="icon">💾</div><h3>Import from the card</h3><p>Plug in an SD card and import it or look through it first. Name folders and files with variables like {date}_{event}_{seq}, make a backup copy, add your IPTC template, or take just the photos you locked on the camera.</p></div>
-      <div class="card"><div class="icon">▦</div><h3>Fast culling</h3><p>RAW files from every major camera or JPEG. See the stars you gave them on the camera and where it focused (Sony, Canon, Nikon, Fujifilm), tag and color-label with one key, then caption your picks and send them to Lightroom.</p></div>
-      <div class="card"><div class="icon">⇪</div><h3>Send to editors</h3><p>Dropbox, Google Drive, Box, OneDrive or an FTP / SFTP server, in the background while you keep shooting, or the moment a card is imported. Photos and video clips.</p></div>
+    <p class="lead">Made by a working sports photographer for game-day speed: keyboard-first, accurate names, captions that read like the wire.</p>
+    <div class="grid four">
+      <div class="item"><h3>Import from the card</h3><p>Plug in an SD card and import it or look through it first. Name folders and files with variables like {date}_{event}_{seq}, make a backup copy, add your IPTC template, or take just the photos you locked on the camera.</p></div>
+      <div class="item"><h3>Fast culling</h3><p>RAW files from professional cameras, or JPEG. See the stars you gave them on the camera and where it focused (Sony, Canon, Nikon, Fujifilm), tag and color-label with one key, then caption your picks and send them to Lightroom.</p></div>
+      <div class="item"><h3>Send to editors</h3><p>Dropbox, Google Drive, Box, OneDrive or an FTP / SFTP server, in the background while you keep shooting, or the moment a card is imported. Photos and video clips.</p></div>
+      <div class="item"><h3>AI Suggest, if you want it</h3><p>Reads jersey numbers and learns faces while you tag, then offers the names. It runs on your computer, not in the cloud. Optional, off by default, and there's a <a href="#download">Non AI version</a>.</p></div>
     </div>
-    <details class="more-features">
-      <summary>More features</summary>
+    <details class="more">
+      <summary>All features</summary>
       <div class="grid">
-      <div class="card"><div class="icon">⇣</div><h3>Rosters in minutes</h3><p>Paste a team's roster page (college sites, ESPN, NFL, NBA, NHL, MLB, MLS) or type one right in the app, even offline. Your rosters are saved inside the app, one click starts next season's, and your own spellings are always kept.</p></div>
-      <div class="card"><div class="icon">☰</div><h3>Full IPTC templates</h3><p>Byline, credit, copyright, usage terms, location, job ID and more, saved by client or team. Only the fields you change are written; everything already in your photos is kept.</p></div>
-      <div class="card"><div class="icon">Aa</div><h3>Rename by player</h3><p>Every photo you save is renamed after its players: MarcusHale1, MarcusHale2… Pick LastFirst, Last_First, Last, FirstLast or First_Last; numbering carries on across games. <a href="batch-rename-photos-player-names.html">Renaming photos with player names</a>.</p></div>
-      <div class="card"><div class="icon">⏱</div><h3>Track your speed</h3><p>Your seconds per photo, your average and your personal best, plus your top 10 most-photographed players, so nobody gets missed.</p></div>
-      <div class="card"><div class="icon">⌨</div><h3>Your keys, your way</h3><p>Keyboard-first from the start, and now every shortcut is yours to change: click a key, press the new one. Clashes are caught, and Reset puts the defaults back.</p></div>
-      <div class="card"><div class="icon">⛨</div><h3>Private and offline</h3><p>Everything runs on your computer and works without internet. Standard IPTC and XMP that Lightroom, wire services and most photo platforms read.</p></div>
+        <div class="item"><h3>Tag by jersey number</h3><p>Type <kbd>8</kbd> and press Enter. Your roster turns numbers, positions and short codes into exact names for both teams, so they match the athletes' accounts every time. Go back and fix any photo; its caption follows.</p></div>
+        <div class="item"><h3>Automatic Getty-style captions</h3><p>"Player of the Team during the A vs. B game at Stadium on Date. (Photo by You)". <kbd>&gt;</kbd> adds it instantly, <kbd>?</kbd> lets you write the moment, <kbd>&lt;</kbd> reuses the last one. <a href="sports-photo-captioning-software.html">More on captions</a>.</p></div>
+        <div class="item"><h3>Rosters in minutes</h3><p>Paste a team's roster page (college sites, ESPN, NFL, NBA, NHL, MLB, MLS) or type one right in the app, even offline. Your rosters are saved inside the app, one click starts next season's, and your own spellings are always kept.</p></div>
+        <div class="item"><h3>Full IPTC templates</h3><p>Byline, credit, copyright, usage terms, location, job ID and more, saved by client or team. Only the fields you change are written; everything already in your photos is kept.</p></div>
+        <div class="item"><h3>Rename by player</h3><p>Every photo you save is renamed after its players: MarcusHale1, MarcusHale2… Pick LastFirst, Last_First, Last, FirstLast or First_Last, or build your own Name Format; numbering carries on across games. <a href="batch-rename-photos-player-names.html">Renaming photos with player names</a>.</p></div>
+        <div class="item"><h3>Import automatically</h3><p>Plug in the card and your locked selects are copied, backed up and sent to your editors with no clicks. <kbd>I</kbd> Metadata Selects names and captions your picks right away; Lightroom gets them on import.</p></div>
+        <div class="item"><h3>Focus points</h3><p><kbd>F</kbd> shows a box exactly where the camera focused, read from the photo itself (Sony, Canon, Nikon Z and Fujifilm). Click to zoom and check focus.</p></div>
+        <div class="item"><h3>Track your speed</h3><p>Your seconds per photo, your average and your personal best, plus your top 10 most-photographed players, so nobody gets missed. Breaks don't count against you.</p></div>
+        <div class="item"><h3>Support for professional camera formats</h3><p>Sony XAVC (MXF and MP4), ProRes, DNxHD / DNxHR, H.264 and HEVC from phones and mirrorless cameras, XDCAM, AVCHD and GoPro. Smooth scrubbing in 4K, and LOG footage shown in normal color.</p></div>
+        <div class="item"><h3>Your keys, your way</h3><p>Keyboard-first from the start, and every shortcut is yours to change: click a key, press the new one. Clashes are caught, and Reset puts the defaults back.</p></div>
+        <div class="item"><h3>Private and offline</h3><p>Process your photos and footage locally, even without an internet connection. Periodic license verification requires internet access. Standard IPTC and XMP that Lightroom, wire services and most photo platforms read.</p></div>
       </div>
     </details>
   </div>
 </section>
 
-<section id="video" class="video">
+<section class="founder" id="story">
   <div class="wrap">
-    <h2>Label your video clips, too</h2>
-    <p class="sub">Label Clips: watch each clip, type its name the same way you tag photos, and move on. Built for sports video teams who rename every clip after the game. Got an idea for it? <a href="contact.html?topic=suggestion">Tell us what you'd like</a>.</p>
-    <div class="row">
-      <div class="text">
-        <h3>Name a clip in seconds</h3>
-        <p>Type <kbd>12</kbd> and Enter for the player's last name, add the play with your own short codes (<kbd>pc</kbd> → pass complete to), then <kbd>+</kbd> to rename and go to the next clip, or <kbd>⌘S</kbd> to rename and stay.</p>
-        <ul>
-          <li>Players who share a last name get their initial (Jones B)</li>
-          <li>New: add the game's play-by-play PDF and pick each clip's play with ⌘1-3 (Game Book, beta)</li>
-          <li>Plays MXF, MOV and MP4, frame by frame, straight off the drive</li>
-        </ul>
-      </div>
-      <picture><source type="image/webp" srcset="images/label-clips.webp"><img src="images/label-clips.png" alt="Label Clips: a clip list, the video with In and Out marks, and a clip being named" loading="lazy" width="1500" height="938"></picture>
+    <div class="benchmark">
+      <span class="kicker">From the founder's timed test</span>
+      <figure>
+        <blockquote>In a timed test, I tagged 1,000 photos an hour faster than with the tool we used before.</blockquote>
+        <figcaption>Adam · Sports photographer &amp; videographer, creator of Metadata Express</figcaption>
+      </figure>
     </div>
-    <div class="grid">
-      <div class="card"><div class="icon">▶</div><h3>Every camera format</h3><p>Sony XAVC (MXF and MP4), ProRes, DNxHD / DNxHR, H.264 and HEVC from phones and mirrorless cameras, XDCAM, AVCHD and GoPro. Smooth scrubbing in 4K.</p></div>
-      <div class="card"><div class="icon">✂</div><h3>Selects to your edit</h3><p>Mark In and Out or star your best clips, then export a timeline for Premiere Pro, Final Cut Pro or DaVinci Resolve, trimmed and already named. <a href="guide-video-selects.html">How it works</a>. Or see <a href="label-sports-video-clips.html">labeling clips by player</a>.</p></div>
-      <div class="card"><div class="icon">⇪</div><h3>Send, copy, move</h3><p>Send clips to the same Dropbox, Drive or FTP destinations as your photos, or copy and move them to another drive. Sony's clip files travel along.</p></div>
-      <div class="card"><div class="icon">⌘</div><h3>Your own actions</h3><p>Every sport labels differently. Make your own codes for the plays you shoot and the words your team uses, and set the keys the way you like them.</p></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="row">
-      <div class="text">
-        <h3>A caption for every photo, without the typing</h3>
-        <p>Set up the game once (matchup, venue, date, photographer) and every tagged photo gets a complete, properly worded caption.</p>
-        <ul>
-          <li><kbd>&gt;</kbd> adds the caption instantly</li>
-          <li><kbd>?</kbd> opens the box to write your own moment</li>
-          <li><kbd>&lt;</kbd> reuses the last description</li>
-        </ul>
-      </div>
-      <picture><source type="image/webp" srcset="images/description.webp"><img src="images/description.png" alt="The Add Description box with a typed sentence and the full caption below" loading="lazy" width="760" height="368"></picture>
-    </div>
-    <div class="row flip">
-      <div class="text">
-        <h3>Import and cull at game speed</h3>
-        <p>Plug in a card and Metadata Express asks what to do: import it, or open it to pick the shots first. Thumbnails appear straight from your RAW files. Tag with <kbd>T</kbd>, color-label with <kbd>1</kbd>–<kbd>5</kbd>, and filter by the stars or locks you set on the camera.</p>
-        <ul>
-          <li>Import automatically: plug in the card and your locked selects are copied, backed up and sent to your editors with no clicks</li>
-          <li><kbd>I</kbd> Metadata Selects: name and caption your picks right away; Lightroom gets them on import</li>
-          <li>Send to Dropbox, Google Drive, Box, OneDrive or FTP while you keep working</li>
-          <li><kbd>F</kbd> Focus points: a box shows exactly where the camera focused, read from the photo itself (Sony, Canon, Nikon Z and Fujifilm)</li>
-          <li><kbd>⌘Y</kbd> copy or move, rename with variables and undo, click to zoom and check focus</li>
-        </ul>
-      </div>
-      <picture><source type="image/webp" srcset="images/cull.webp"><img src="images/cull.png" alt="Cull mode showing a grid of photos with color labels and tags" loading="lazy" width="1500" height="900"></picture>
-    </div>
-    <div class="row">
-      <div class="text">
-        <h3>Get faster every game</h3>
-        <p>Metadata Express times every photo you tag. Click the chart icon, or press <kbd>⌘T</kbd>, to see your seconds per photo this session, your average and your personal best, plus your top 10 most-photographed players.</p>
-        <ul>
-          <li>Your pace shows quietly while you tag</li>
-          <li>Breaks don't count against you</li>
-          <li>Your stats stay on your computer</li>
-        </ul>
-      </div>
-      <picture><source type="image/webp" srcset="images/stats.webp"><img src="images/stats.png" alt="Stats window: seconds per photo this session, average and personal best, and the top 10 players" loading="lazy" width="480" height="556"></picture>
-    </div>
-    <div class="row flip">
-      <div class="text">
-        <h3>Set up a game in seconds</h3>
-        <p>Your roster (<a href="roster.html">how to make one</a>), photographer, team and IPTC template are remembered between games. Add the game book for play-by-play caption ideas, and turn on AI Suggest if you want it.</p>
-      </div>
-      <picture><source type="image/webp" srcset="images/session.webp"><img src="images/session.png" alt="Session Setup screen with event, photographer, location and roster" loading="lazy" width="1000" height="920"></picture>
+    <div class="story">
+      <h2>Why I built this</h2>
+      <p>I'm a photographer and videographer for a sports team in New Jersey, and I've been shooting sports since 2017. I got into creative work in college, when I found out engineering just wasn't for me and I wanted something that would activate the creative part of my brain. Photography and video do that for me.</p>
+      <details class="more" id="full-story">
+        <summary>Read My Story</summary>
+      <p>We used to tag all our photos after exporting them, on an athlete delivery app. Tagging the players took forever. When we switched to Greenfly, we found out it could put a photo in the right player's gallery if the keywords in the metadata included the player's name exactly as it is on the Greenfly roster. We tried other apps, but it was still tedious and time consuming.</p>
+      <p>So I built this for our team over the summer, as a fun project during the long days of training camp. There were plenty of issues at first, since I'm not a software developer. I used Claude to help me, because that was the only way I could get it to do what I needed.</p>
+      <p>Once the metadata part was working, we wanted to see how far we could take it. So we kept adding the features that help our own workflow: importing straight from the card, culling, and sending photos to our editors. If it helps us, we figure it can help others too.</p>
+      <p>After six weeks of our in-house photographers, editors, interns and me using it every game, I wanted to share it. It saves us a lot of time after games, and adding metadata is honestly more enjoyable now. In a timed test, I tagged 1,000 photos an hour faster than with the tool we used before.</p>
+      <p>The subscription isn't about getting rich. Building and keeping something like this running has real costs: development tools, the website, payment processing and the updates that keep it working. The 14-day free trial is there so you can decide for yourself if it's worth it.</p>
+      </details>
+      <p class="sign">Adam<span>Sports photographer &amp; videographer</span></p>
     </div>
   </div>
 </section>
 
 <section id="pricing">
   <div class="wrap">
-    <h2>Simple pricing</h2>
-    <p class="sub">Every feature, on up to two computers, with all updates included.</p>
-    <p class="edu-note"><a href="education.html"><span aria-hidden="true">🎓</span> High school and college students: get the <strong>educational discount</strong> <span aria-hidden="true">→</span></a></p>
+    <span class="kicker">Pricing</span>
+    <h2>One subscription. <span class="keep">Every feature.</span></h2>
+    <p class="lead">Use MDX on up to two computers per seat, with all updates included.</p>
     <div class="prices">
-      <div class="card price">
-        <h3>Monthly</h3>
-        <p class="amount">$9.99</p>
-        <p class="per">per month</p>
-        <ul>
-          <li>All features, including AI Suggest</li>
-          <li>Use on 2 computers</li>
-          <li>Free updates</li>
-          <li>Cancel anytime</li>
-        </ul>
-        <a class="btn primary" data-checkout="monthly" href="https://buy.stripe.com/7sY8wI5zE7sn97UfQlbV603">Subscribe monthly</a>
-      </div>
-      <div class="card price best">
+      <div class="price best">
         <span class="tag">BEST VALUE</span>
         <h3>Yearly</h3>
-        <p class="amount">$99</p>
-        <p class="per">per year (about $8.25/month)</p>
-        <ul>
-          <li>All features, including AI Suggest</li>
-          <li>Use on 2 computers</li>
-          <li>Free updates</li>
-          <li>Cancel anytime</li>
-        </ul>
+        <p class="amount">$8.25<small> a month</small></p>
+        <p class="billed">$99 billed once a year</p>
+        <p class="save">Save $20.88 a year compared with monthly</p>
         <a class="btn primary" data-checkout="yearly" href="https://buy.stripe.com/6oU00c9PU13ZabYgUpbV604">Subscribe yearly</a>
       </div>
+      <div class="price">
+        <h3>Monthly</h3>
+        <p class="amount">$9.99<small> a month</small></p>
+        <p class="billed">Billed every month</p>
+        <a class="btn" data-checkout="monthly" href="https://buy.stripe.com/7sY8wI5zE7sn97UfQlbV603">Subscribe monthly</a>
+      </div>
+      <div class="price trial">
+        <h3>Not ready to subscribe?</h3>
+        <p class="amount">Free<small> for 14 days</small></p>
+        <p class="billed">Every feature. No account, no card.</p>
+        <a class="btn os-btn" data-track="pricing_trial" href="#download">Download the free trial</a>
+      </div>
     </div>
-    <p class="trial team-line"><strong>Buying for a team?</strong> Choose how many seats at checkout: one license key covers everyone (2 computers per seat), and <strong>3 or more seats are 10% off</strong>.</p>
-    <p class="trial">Try everything free for 14 days. No card needed for the trial. Prices in US dollars; sales tax or VAT is added where required.</p>
+    <p class="both">Both plans include every feature, AI Suggest too. Cancel anytime.</p>
+    <div class="offers">
+      <div class="offer edu"><div><h3>Student? Get the educational discount.</h3><p>High school and college students pay a student price. Apply with your school email.</p></div><a class="btn" href="education.html">Get the student price</a></div>
+      <div class="offer"><div><h3>Buying for a team?</h3><p class="team-line">Choose how many seats at checkout: one license key covers everyone (2 computers per seat), and <strong>3 or more seats are 10% off</strong>.</p></div></div>
+    </div>
+    <p class="fine">Prices in US dollars; sales tax or VAT is added where required.</p>
   </div>
 </section>
 
 <section id="download" class="download">
   <div class="wrap">
+    <span class="kicker">Free trial</span>
     <h2>Try Metadata Express free</h2>
-    <p class="sub">Download, open and start tagging. The 14-day trial includes every feature.</p>
-    <div class="card">
-      <div class="downloads">
-        <a class="btn primary" href="https://github.com/MDA-code/metadata-express/releases/latest/download/Metadata-Express.dmg">Download for Mac</a>
-        <a class="btn primary" href="https://github.com/MDA-code/metadata-express/releases/latest/download/Metadata-Express-Setup.exe">Download for Windows</a>
+    <p class="lead">Your 14 days include every feature and start the first time you open the app.</p>
+
+    <div class="dl-grid">
+    <div>
+    <div class="os" id="os-cards">
+      <div id="card-mac">
+        <h3>Mac</h3>
+        <a class="btn primary" data-track="download_card_mac" href="https://github.com/MDA-code/metadata-express/releases/latest/download/Metadata-Express.dmg">Download for Mac</a>
+        <p>Metadata-Express.dmg · about 340 MB</p>
+        <p>Apple silicon (M1 or newer), macOS 13 Ventura or later</p>
       </div>
-      <p class="reqs">Free for 14 days, no card needed. About 340 MB (Mac) or 165 MB (Windows).</p>
-      <p class="reqs"><strong>Runs on:</strong> a Mac with Apple silicon (M1 or newer) and macOS 13 Ventura or later (Intel Macs aren't supported), or 64-bit Windows 10 or 11. <a href="#will-it-run" onclick="document.getElementById('will-it-run').open = true">How to check</a></p>
-      <p class="reqs"><strong>Need a version with no AI at all?</strong> The Non AI version leaves out AI Suggest completely; everything else is the same. <a href="https://github.com/MDA-code/metadata-express/releases/latest/download/Metadata-Express-NoAI.dmg">Non AI for Mac</a> · <a href="https://github.com/MDA-code/metadata-express/releases/latest/download/Metadata-Express-NoAI-Setup.exe">Non AI for Windows</a></p>
-      <div class="install">
-        <h3>Installing on a Mac</h3>
+      <div id="card-windows">
+        <h3>Windows</h3>
+        <a class="btn primary" data-track="download_card_windows" href="https://github.com/MDA-code/metadata-express/releases/latest/download/Metadata-Express-Setup.exe">Download for Windows</a>
+        <p>Metadata-Express-Setup.exe · about 260 MB</p>
+        <p>64-bit Windows 10 or 11</p>
+      </div>
+    </div>
+
+    <div class="phone-download" id="phone-download" hidden>
+      <h3>You're on a phone</h3>
+      <p class="fine">Metadata Express runs on a Mac or Windows computer. Send yourself the link and download it there. The Non AI versions are on the same page.</p>
+      <div class="send">
+          <button class="btn primary send-toggle" id="phone-dl-toggle" type="button" aria-expanded="false" aria-controls="phone-dl-actions">Send Download Link</button>
+          <div class="send-actions" id="phone-dl-actions" hidden>
+            <a class="btn" id="phone-dl-email" data-track="phone_email_download" href="mailto:?subject=Metadata%20Express&amp;body=Download%20Metadata%20Express%20on%20your%20Mac%20or%20Windows%20computer%20(free%20for%2014%20days)%3A%0A%0Ahttps%3A%2F%2Fmetadataexpress.com%2F%23download">Email me the link</a>
+            <button class="btn share-link" id="phone-dl-share" data-track="phone_share_download" type="button" hidden>Share the link</button>
+            <button class="btn copy-link" id="phone-dl-copy" data-track="phone_copy_download" type="button">Copy the link</button>
+            <p class="copied" role="status"></p>
+          </div>
+        </div>
+    </div>
+
+    <p class="reqs" id="noai-line"><strong>Need a version with no AI at all?</strong> The Non AI version leaves out AI Suggest completely; everything else is the same. <a data-track="download_noai_mac" href="https://github.com/MDA-code/metadata-express/releases/latest/download/Metadata-Express-NoAI.dmg">Non AI for Mac</a> (about 95&nbsp;MB) · <a data-track="download_noai_windows" href="https://github.com/MDA-code/metadata-express/releases/latest/download/Metadata-Express-NoAI-Setup.exe">Non AI for Windows</a> (about 140&nbsp;MB)</p>
+
+    </div>
+    <div>
+    <div class="reqs" id="requirements">
+      <h3>System requirements</h3>
+      <p><strong>Mac:</strong> Apple silicon (M1 or newer), macOS 13 Ventura or later. Intel Macs aren't supported. AI Suggest needs macOS 14 Sonoma or later, 16 GB of memory and a one-time ~6 GB download.</p>
+      <p><strong>Windows:</strong> 64-bit Windows 10 or 11. AI Suggest needs 16 GB of memory, an NVIDIA graphics card with 8 GB of video memory, and a one-time ~6 GB download.</p>
+      <p><a href="#will-it-run" id="check-link">How to check your computer</a> · <a href="roster.html">Roster guide</a> · <a href="guides.html">All guides</a></p>
+    </div>
+    <div class="install-grid">
+      <details id="install-mac">
+        <summary>Installing on a Mac</summary>
         <ol>
           <li>Open the downloaded <strong>Metadata-Express.dmg</strong> and drag <strong>Metadata Express</strong> into <strong>Applications</strong>.</li>
-          <li>Open Metadata Express from Applications. The first time, macOS says it can't verify the app: click <strong>Done</strong> (not Move to Trash).</li>
-          <li>Open <strong>System Settings › Privacy &amp; Security</strong>, scroll down to the message about Metadata Express, click <strong>Open Anyway</strong>, and enter your Mac password.</li>
+          <li>Open Metadata Express from Applications. macOS asks if you're sure you want to open an app downloaded from the internet: click <strong>Open</strong>.</li>
         </ol>
-        <p>You only do this once; after that it opens like any other app and updates itself.</p>
-      </div>
-      <div class="install">
-        <h3>Installing on Windows</h3>
+        <p>The app is signed and notarized by Apple. After the first time, it opens like any other app and updates itself.</p>
+      </details>
+      <details id="install-windows">
+        <summary>Installing on Windows</summary>
         <ol>
           <li>Open the downloaded <strong>Metadata-Express-Setup.exe</strong>.</li>
           <li>If Windows says <strong>"Windows protected your PC"</strong>, click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
           <li>Follow the installer. No administrator password is needed, and Metadata Express is added to the Start menu.</li>
         </ol>
         <p>You only do this once; after that it updates itself.</p>
-      </div>
-      <p class="reqs"><strong>Mac:</strong> Apple silicon (M1 or newer), macOS 13 Ventura or later. AI Suggest needs macOS 14 Sonoma or later, 16 GB of memory and a one-time ~6 GB download.</p>
-      <p class="reqs"><strong>Windows:</strong> 64-bit Windows 10 or 11. AI Suggest needs 16 GB of memory, an NVIDIA graphics card with 8 GB of video memory, and a one-time ~6 GB download.</p>
+      </details>
+    </div>
+    </div>
+    </div>
+
+    <div class="next-steps" id="next-steps" hidden tabindex="-1">
+      <h3>Your download has started</h3>
+      <p class="fine" style="color:#d9d3bf;margin:0">While it downloads, here's how to get to your first tagged photo or named clip in a few minutes:</p>
+      <ol>
+        <li><strong>Install it.</strong> <span id="next-install">Open the downloaded file and follow the steps below.</span></li>
+        <li><strong>Open Metadata Express.</strong> Your 14-day trial starts right away. No account or card.</li>
+        <li><strong>Load a roster.</strong> Paste your team's roster page, or start with a sample: <a href="downloads/sample-roster-football.txt" download="Sample roster (football).txt">football</a> · <a href="downloads/sample-roster-basketball.txt" download="Sample roster (basketball).txt">basketball</a>. <a href="roster.html">Roster guide</a></li>
+        <li><strong>Tag your first photos or name your first clips.</strong> <a href="guide-tag-by-jersey-number.html">Tag by jersey number</a> · <a href="label-sports-video-clips.html">Label clips by player</a> · <a href="name-football-clips-from-play-by-play.html">Game Book</a></li>
+      </ol>
+      <p class="fine" style="color:#d9d3bf;margin:6px 0 0">Questions on day one? <a href="contact.html?topic=help">Send us a message</a> and we'll reply by email.</p>
     </div>
   </div>
 </section>
 
-<section id="story" class="story">
+<section id="faq" class="faq">
   <div class="wrap">
-    <h2>Why I built this</h2>
-    <div class="card story-card">
-      <p>I'm a photographer and videographer for a sports team in New Jersey, and I've been shooting sports since 2017. I got into creative work in college, when I found out engineering just wasn't for me and I wanted something that would activate the creative part of my brain. Photography and video do that for me.</p>
-      <p>We used to tag all our photos after exporting them, on an athlete delivery app. Tagging the players took forever. When we switched to Greenfly, we found out it could put a photo in the right player's gallery if the keywords in the metadata included the player's name exactly as it is on the Greenfly roster. We tried other apps, but it was still tedious and time consuming.</p>
-      <p>So I built this for our team over the summer, as a fun project during the long days of training camp. There were plenty of issues at first, since I'm not a software developer. I used Claude to help me, because that was the only way I could get it to do what I needed.</p>
-      <p>Once the metadata part was working, we wanted to see how far we could take it. So we kept adding the features that help our own workflow: importing straight from the card, culling, and sending photos to our editors. If it helps us, we figure it can help others too.</p>
-      <p>After six weeks of our in-house photographers, editors, interns and me using it every game, I wanted to share it. It saves us a lot of time after games, and adding metadata is honestly more enjoyable now. In a timed test, I tagged 1,000 photos an hour faster than with the tool we used before.</p>
-      <p>The subscription isn't about getting rich. Building and keeping something like this running has real costs: development tools, the website, payment processing and the updates that keep it working. The 14-day free trial is there so you can decide for yourself if it's worth it.</p>
-      <p class="sign">Adam<br><span>Sports photographer &amp; videographer</span></p>
+    <div>
+      <span class="kicker">Questions</span>
+      <h2>Before your<br>first game.</h2>
+      <p class="lead">Something else? <a href="contact.html?topic=help">Send us a message</a>.</p>
     </div>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="wrap">
-    <h2>Questions</h2>
-    <div class="faq">
+    <div class="faq-list">
       <details><summary>Does it use AI?</summary><p>Only if you want it to. Tagging, captions, culling and Lightroom transfer use no AI: you type a number and it looks the name up in your own roster. AI Suggest is optional, off by default, and runs only on your computer. If your clients require no AI at all, download the <a href="#download">Non AI version</a>: it doesn't include any AI software, and it updates only to Non AI versions.</p></details>
       <details><summary>Do my photos or clips get uploaded anywhere?</summary><p>No. Metadata Express works on the photos and video clips on your computer and writes the metadata into the files themselves. Your files, rosters and captions never leave your computer unless you send them.</p></details>
       <details><summary>How do I make a roster?</summary><p>It's a list with one line per athlete: their jersey number and name. Let Metadata Express make one from the team's roster page, or type it in the app with <strong>Choose Roster › Create a Roster</strong>. It's kept in your Saved Rosters, and New Season copies it for next year. You can also bring in a text file; see our <a href="roster.html">step-by-step roster guide</a>.</p></details>
       <details><summary>Can it send photos to my editors or social team?</summary><p>Yes. Click <strong>Send</strong> in Import / Cull and add a destination: your Dropbox, Google Drive, Box or OneDrive folder (found automatically; their app uploads it), or an FTP / SFTP server from your outlet or team. Photos go in the background, JPEGs only if you like, and can go automatically right after you import a card. Passwords are kept in your computer's keychain.</p></details>
       <details id="will-it-run"><summary>Will it run on my computer?</summary><p><strong>Mac:</strong> it needs Apple silicon (M1, M2, M3, M4 or newer) and macOS 13 Ventura or later. To check, open the Apple menu → <strong>About This Mac</strong>: “Chip” should say Apple M… and the macOS version should be 13 or higher. Intel Macs aren't supported. <strong>Windows:</strong> 64-bit Windows 10 or 11. AI Suggest also needs 16 GB of memory (on a Mac, macOS 14 Sonoma or later; on Windows, an NVIDIA graphics card with 8 GB of video memory); everything else runs on any supported computer. Try it free for 14 days to be sure.</p></details>
-      <details><summary>Which files does it work with?</summary><p>JPEG and RAW files from every major camera: Sony, Canon, Nikon, Fujifilm, OM System / Olympus, Panasonic, Pentax, Ricoh, Leica, Hasselblad, Phase One, Sigma and DNG. Tags and captions go inside JPEGs and into an .xmp file next to each RAW, which Lightroom and other photo software read.</p></details>
+      <details><summary>Which files does it work with?</summary><p>JPEG and RAW files from Sony, Canon, Nikon, Fujifilm, OM System / Olympus, Panasonic, Pentax, Ricoh, Leica, Hasselblad, Phase One, Sigma and DNG. Tags and captions go inside JPEGs and into an .xmp file next to each RAW, which Lightroom and other photo software read.</p></details>
       <details><summary>Does it work with video?</summary><p>Yes, with <strong>Label Clips</strong>. It plays your clips (MXF, MOV and MP4 from Sony, Canon, Panasonic, Fujifilm, Nikon, phones and GoPro, including XAVC, ProRes, DNxHD and HEVC) and lets you rename each one as you watch: a jersey number and Enter puts in the player, your own codes add the play. Mark In / Out and export your selects as a timeline for Premiere Pro, Final Cut Pro or DaVinci Resolve. Camera RAW video (BRAW, R3D) can be renamed and sent, but needs the camera maker's software to play.</p></details>
+      <details><summary>What is Game Book?</summary><p>Game Book (beta) in Label Clips reads the game's play-by-play PDF and lines your clips up with the plays by when each clip was recorded. It suggests the likeliest three plays for each clip, named your way. It reads college football and basketball books from NCAA LiveStats and school stat crews; more layouts are coming. See <a href="name-football-clips-from-play-by-play.html">how Game Book works</a>.</p></details>
+      <details class="more-q" id="more-questions"><summary>More questions</summary>
       <details><summary>Will it work with the platform my team uses?</summary><p>Metadata Express writes standard IPTC and XMP keywords and captions, the same fields Lightroom, wire services and most photo-sharing and athlete-delivery platforms read.</p></details>
       <details><summary>Can it rename my files with player names?</summary><p>Yes. In Session Setup, check <strong>Rename photos with player names when saving</strong> and choose a style: HaleMarcus1, Hale_Marcus_1, HALE_1, MarcusHale1 or Marcus_Hale_1. Photos with several players get every name (MarcusHale_DevinBrooks1), numbers continue from what's already in the folder so nothing is overwritten, and the tags and captions are still written as usual.</p></details>
       <details><summary>Will it overwrite the IPTC template I already use?</summary><p>No. Metadata Express only writes the caption, keywords, the people shown and the template fields you fill in. Everything else already in your photos (byline, location, instructions, ratings, camera data) is kept. You can also build your full template right in the app.</p></details>
@@ -277,36 +448,29 @@
       <details><summary>Can I use it on my laptop and my desktop?</summary><p>Yes. Each subscription works on 2 computers. You can move it to a new computer anytime from About &amp; License &gt; Deactivate.</p></details>
       <details><summary>How do I cancel or change my plan?</summary><p>Open <a href="https://billing.stripe.com/p/login/eVq6oAd263c73NAaw1bV600">Manage subscription</a> (or <strong>About &amp; License › Manage Subscription</strong> in the app) and sign in with the email you subscribed with. You can switch between monthly and yearly, update your card, or cancel. If you cancel, you keep using Metadata Express until the end of the period you paid for and won't be charged again. See our <a href="refunds.html">refund policy</a>.</p></details>
       <details><summary>Is there a Windows version?</summary><p>Yes. <a href="#download">Download for Windows</a> above. Your subscription's 2 computers can be any mix of Mac and Windows.</p></details>
-      <details><summary>Can I suggest a feature?</summary><p>Please do. Click <strong>💡 Got an idea?</strong> (or <strong>Suggest a feature</strong>) in the app, <a href="contact.html?topic=suggestion">send a suggestion here</a>, or email <a href="mailto:suggestions@metadataexpress.com">suggestions@metadataexpress.com</a>. Every one is read by the person who builds Metadata Express.</p></details>
+      <details><summary>Can I suggest a feature?</summary><p>Please do. Click <strong>Got an idea?</strong> (or <strong>Suggest a feature</strong>) in the app, <a href="contact.html?topic=suggestion">send a suggestion here</a>, or email <a href="mailto:suggestions@metadataexpress.com">suggestions@metadataexpress.com</a>. Every one is read by the person who builds Metadata Express.</p></details>
       <details><summary>How do I get help?</summary><p>Send us a message through the <a href="contact.html?topic=help">contact form</a> and we'll reply by email.</p></details>
+      </details>
     </div>
   </div>
 </section>
 
 </main>
 
-<footer>
+<footer class="site">
   <div class="wrap">
-    <div>
-      <a href="#story">Our story</a><a href="#download">Downloads</a><a href="#faq">FAQ</a><a href="education.html">Educational discount</a><a href="guides.html">Guides</a><a href="roster.html">Roster guide</a><a href="contact.html?topic=suggestion">Suggest a feature</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refunds.html">Refunds</a><a href="https://billing.stripe.com/p/login/eVq6oAd263c73NAaw1bV600">Manage subscription</a><a href="contact.html">Contact</a>
-    </div>
+    <nav aria-label="Footer">
+      <a href="#features">Features</a><a href="#story">Our story</a><a href="#download">Downloads</a><a href="#faq">FAQ</a><a href="education.html">Educational discount</a><a href="guides.html">Guides</a><a href="roster.html">Roster guide</a><a href="contact.html?topic=suggestion">Suggest a feature</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refunds.html">Refunds</a><a href="https://billing.stripe.com/p/login/eVq6oAd263c73NAaw1bV600">Manage subscription</a><a href="contact.html">Contact</a>
+    </nav>
     <div>© 2026 Metadata Express · Made by Adam</div>
   </div>
 </footer>
 
-<script>
-  // Both downloads at the top; the visitor's own computer gets the
-  // purple button, first.
-  (function () {
-    var mac = document.getElementById("hero-mac"), windows = document.getElementById("hero-windows");
-    if (mac && windows && /Windows/i.test(navigator.userAgent)) {
-      windows.classList.add("primary");
-      mac.classList.remove("primary");
-      windows.parentNode.insertBefore(windows, mac);
-    }
-  })();
-</script>
-<script src="site.js" defer></script>
+<div class="dl-toast" id="dl-toast" role="status" hidden><span id="dl-toast-text">Your download has started.</span><a class="btn small primary" href="#next-steps" id="dl-toast-next">Next steps</a><button class="btn small" type="button" id="dl-toast-close">Close</button></div>
+
+<dialog class="zoom" id="zoom"><button class="btn small close" type="button" id="zoom-close">Close</button><img id="zoom-img" alt=""></dialog>
+
+<script src="home.js" defer></script>
 <script src="analytics.js" defer></script>
 </body>
 </html>
