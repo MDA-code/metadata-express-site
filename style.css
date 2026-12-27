@@ -244,3 +244,13 @@ picture img.zoomable { cursor: zoom-in; }
 .zoom-hint { position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%); color: #fff; background: rgba(0, 0, 0, .55); padding: 6px 14px; border-radius: 999px; font-size: 13px; pointer-events: none; }
 
 [hidden] { display: none !important; }
+
+/* The narrowest phones (320 px): the header, footer, file names and tables fit. */
+@media (max-width: 350px) {
+  .wrap { padding: 0 16px; }
+  header.site .wrap { gap: 8px; }
+  header.site .btn.small { padding: 9px 11px; }
+  footer a { display: inline-block; }
+  .legal p code, .legal li code, .legal td code { overflow-wrap: anywhere; }
+  .legal th, .legal td { overflow-wrap: anywhere; }
+}
