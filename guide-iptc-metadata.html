@@ -25,6 +25,9 @@
     .legal table { width: 100%; border-collapse: collapse; margin: 12px 0 4px; font-size: 16px; }
     .legal th, .legal td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--card-border); color: var(--muted); vertical-align: top; }
     .legal th { color: var(--text); font-size: 14px; }
+    @media (max-width: 600px) { .legal table { font-size: 14px; } .legal th, .legal td { padding: 8px 5px; } .legal th { font-size: 13px; } }
+    @media (max-width: 380px) { .legal table { font-size: 13px; } .legal th, .legal td { padding: 8px 3px; } }
+    @media (max-width: 350px) { .legal th, .legal td { overflow-wrap: anywhere; } }
     .legal ol li, .legal ul li { margin: 6px 0; }
     .downloads { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0 6px; }
     .tip { border-left: 3px solid var(--accent); }
